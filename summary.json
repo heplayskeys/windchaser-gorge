@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:32:11.944484+00:00",
+  "generated_at": "2026-12-14T06:36:19.767327+00:00",
   "sources": [
     {
       "source": "Victor the Inflictor",
@@ -16,33 +16,149 @@
       "source": "The Gorge Is My Gym (Temira)",
       "url": "https://thegorgeismygym.com/forecast",
       "credibility": "Hyperlocal Gorge forecaster since 2006",
-      "ai_summary": null,
-      "zones": [],
+      "ai_summary": "Expect 14-17mph in the western Gorge and gusty 19-22mph east of The Dalles early, fading by afternoon.",
+      "zones": [
+        {
+          "zone": "Stevenson",
+          "low": 14,
+          "high": 17
+        },
+        {
+          "zone": "Mosier",
+          "low": 14,
+          "high": 17
+        },
+        {
+          "zone": "Lyle",
+          "low": 26,
+          "high": 29
+        },
+        {
+          "zone": "Boardman",
+          "low": 26,
+          "high": 29
+        }
+      ],
       "flags": [],
       "mph_mentions": [
         {
           "range": "14-17mph",
-          "where": "Stevenson, the Dalles",
-          "context": "\u2026Those gradients should fall. we may see westerlies at 14-17mph this afternoon from Stevenson to the Dalles if we get\u2026"
+          "where": "Rooster Rock, Viento",
+          "context": "\u2026Res were 30.31/30.28/30.24 to start the day. we\u2019ll see 14-17mph in the far western gorge, iwash/rooster rock to Viento\u2026"
+        },
+        {
+          "range": "19-22mph",
+          "where": "Boardman, Rufus, the Dalles",
+          "context": "\u2026And avery: less. east of the Dalles, you\u2019ll find gusty 19-22mph from Rufus to Boardman until early afternoon, after wh\u2026"
+        },
+        {
+          "range": "26-29mph",
+          "where": "Boardman, Lyle, Mosier, Stevenson",
+          "context": "\u2026Tuesday: gusty 14-17mph from Stevenson to Mosier with 26-29mph from Lyle to Boardman. the wind will fade fast, but if\u2026"
         }
       ],
       "time_segments": [
         {
-          "period": "Afternoon",
+          "period": "Dawn",
           "low": 14,
-          "high": 17
+          "high": 29
+        },
+        {
+          "period": "Early",
+          "low": 19,
+          "high": 22
         }
       ],
-      "zone_periods": []
+      "zone_periods": [
+        {
+          "zone": "Stevenson",
+          "period": "Dawn",
+          "low": 14,
+          "high": 17
+        },
+        {
+          "zone": "Mosier",
+          "period": "Dawn",
+          "low": 14,
+          "high": 17
+        },
+        {
+          "zone": "Lyle",
+          "period": "Dawn",
+          "low": 26,
+          "high": 29
+        },
+        {
+          "zone": "Boardman",
+          "period": "Dawn",
+          "low": 26,
+          "high": 29
+        }
+      ]
     }
   ],
-  "zones": [],
-  "zone_periods": [],
-  "time_segments": [
+  "zones": [
     {
-      "period": "Afternoon",
+      "zone": "Stevenson",
+      "low": 14,
+      "high": 17,
+      "confirmed_by_both": false
+    },
+    {
+      "zone": "Mosier",
+      "low": 14,
+      "high": 17,
+      "confirmed_by_both": false
+    },
+    {
+      "zone": "Lyle",
+      "low": 26,
+      "high": 29,
+      "confirmed_by_both": false
+    },
+    {
+      "zone": "Boardman",
+      "low": 26,
+      "high": 29,
+      "confirmed_by_both": false
+    }
+  ],
+  "zone_periods": [
+    {
+      "zone": "Stevenson",
+      "period": "Dawn",
       "low": 14,
       "high": 17
+    },
+    {
+      "zone": "Mosier",
+      "period": "Dawn",
+      "low": 14,
+      "high": 17
+    },
+    {
+      "zone": "Lyle",
+      "period": "Dawn",
+      "low": 26,
+      "high": 29
+    },
+    {
+      "zone": "Boardman",
+      "period": "Dawn",
+      "low": 26,
+      "high": 29
+    }
+  ],
+  "time_segments": [
+    {
+      "period": "Dawn",
+      "low": 14,
+      "high": 29
+    },
+    {
+      "period": "Early",
+      "low": 19,
+      "high": 22
     }
   ],
   "flags": [],
@@ -50,22 +166,16 @@
   "direction": "W",
   "weekly_outlook": [
     {
-      "day": "Sat",
-      "low": null,
-      "high": null,
-      "direction": "W"
-    },
-    {
       "day": "Sun",
-      "low": 15,
-      "high": 22,
-      "direction": "E"
+      "low": 14,
+      "high": 29,
+      "direction": "W"
     },
     {
       "day": "Mon",
-      "low": 15,
-      "high": 20,
-      "direction": "W"
+      "low": null,
+      "high": null,
+      "direction": null
     },
     {
       "day": "Tue",
@@ -75,9 +185,9 @@
     },
     {
       "day": "Wed",
-      "low": 30,
-      "high": 40,
-      "direction": "W"
+      "low": null,
+      "high": null,
+      "direction": null
     },
     {
       "day": "Thu",
@@ -90,56 +200,15 @@
       "low": null,
       "high": null,
       "direction": null
+    },
+    {
+      "day": "Sat",
+      "low": null,
+      "high": null,
+      "direction": null
     }
   ],
   "weekly_location_forecast": [
-    {
-      "low": 0,
-      "high": 11,
-      "avgKn": 5.6,
-      "zones": [
-        {
-          "zone": "Swell City",
-          "low": 1,
-          "high": 10
-        },
-        {
-          "zone": "Stevenson",
-          "low": 2,
-          "high": 7
-        },
-        {
-          "zone": "Viento",
-          "low": 4,
-          "high": 10
-        },
-        {
-          "zone": "Mosier",
-          "low": 3,
-          "high": 11
-        },
-        {
-          "zone": "The Dalles",
-          "low": 1,
-          "high": 8
-        },
-        {
-          "zone": "Lyle",
-          "low": 0,
-          "high": 10
-        },
-        {
-          "zone": "Rufus",
-          "low": 4,
-          "high": 10
-        },
-        {
-          "zone": "Arlington",
-          "low": 1,
-          "high": 8
-        }
-      ]
-    },
     {
       "low": 0,
       "high": 14,
@@ -148,69 +217,69 @@
         {
           "zone": "Swell City",
           "low": 1,
-          "high": 12
+          "high": 14
         },
         {
           "zone": "Stevenson",
           "low": 3,
-          "high": 14
+          "high": 12
         },
         {
           "zone": "Viento",
-          "low": 3,
+          "low": 2,
           "high": 12
         },
         {
           "zone": "Mosier",
           "low": 1,
-          "high": 14
+          "high": 11
         },
         {
           "zone": "The Dalles",
           "low": 0,
-          "high": 4
+          "high": 6
         },
         {
           "zone": "Lyle",
           "low": 1,
-          "high": 7
+          "high": 12
         },
         {
           "zone": "Rufus",
-          "low": 3,
-          "high": 14
+          "low": 4,
+          "high": 11
         },
         {
           "zone": "Arlington",
-          "low": 4,
+          "low": 3,
           "high": 12
         }
       ]
     },
     {
       "low": 0,
-      "high": 16,
-      "avgKn": 6.6,
+      "high": 17,
+      "avgKn": 6.9,
       "zones": [
         {
           "zone": "Swell City",
-          "low": 0,
-          "high": 10
+          "low": 1,
+          "high": 17
         },
         {
           "zone": "Stevenson",
-          "low": 2,
-          "high": 10
+          "low": 3,
+          "high": 11
         },
         {
           "zone": "Viento",
-          "low": 1,
-          "high": 10
+          "low": 0,
+          "high": 16
         },
         {
           "zone": "Mosier",
-          "low": 0,
-          "high": 16
+          "low": 1,
+          "high": 15
         },
         {
           "zone": "The Dalles",
@@ -219,45 +288,45 @@
         },
         {
           "zone": "Lyle",
-          "low": 1,
-          "high": 10
+          "low": 2,
+          "high": 9
         },
         {
           "zone": "Rufus",
-          "low": 3,
-          "high": 13
+          "low": 2,
+          "high": 10
         },
         {
           "zone": "Arlington",
-          "low": 5,
-          "high": 16
+          "low": 1,
+          "high": 14
         }
       ]
     },
     {
       "low": 1,
-      "high": 22,
-      "avgKn": 9.3,
+      "high": 20,
+      "avgKn": 9.4,
       "zones": [
         {
           "zone": "Swell City",
           "low": 2,
-          "high": 13
+          "high": 15
         },
         {
           "zone": "Stevenson",
           "low": 1,
-          "high": 12
+          "high": 13
         },
         {
           "zone": "Viento",
           "low": 1,
-          "high": 12
+          "high": 15
         },
         {
           "zone": "Mosier",
-          "low": 2,
-          "high": 15
+          "low": 1,
+          "high": 14
         },
         {
           "zone": "The Dalles",
@@ -266,35 +335,35 @@
         },
         {
           "zone": "Lyle",
-          "low": 2,
-          "high": 15
+          "low": 1,
+          "high": 20
         },
         {
           "zone": "Rufus",
-          "low": 3,
-          "high": 22
+          "low": 4,
+          "high": 20
         },
         {
           "zone": "Arlington",
           "low": 6,
-          "high": 22
+          "high": 17
         }
       ]
     },
     {
       "low": 0,
-      "high": 6,
-      "avgKn": 2.2,
+      "high": 9,
+      "avgKn": 2.6,
       "zones": [
         {
           "zone": "Swell City",
-          "low": 0,
+          "low": 1,
           "high": 3
         },
         {
           "zone": "Stevenson",
-          "low": 0,
-          "high": 5
+          "low": 1,
+          "high": 4
         },
         {
           "zone": "Viento",
@@ -308,7 +377,7 @@
         },
         {
           "zone": "The Dalles",
-          "low": 0,
+          "low": 1,
           "high": 4
         },
         {
@@ -318,107 +387,154 @@
         },
         {
           "zone": "Rufus",
-          "low": 0,
+          "low": 1,
           "high": 6
         },
         {
           "zone": "Arlington",
-          "low": 1,
-          "high": 6
+          "low": 0,
+          "high": 9
         }
       ]
     },
     {
-      "low": 0,
-      "high": 10,
-      "avgKn": 4.1,
+      "low": 1,
+      "high": 9,
+      "avgKn": 3.2,
       "zones": [
         {
           "zone": "Swell City",
-          "low": 2,
-          "high": 5
+          "low": 1,
+          "high": 3
         },
         {
           "zone": "Stevenson",
-          "low": 2,
+          "low": 1,
           "high": 4
         },
         {
           "zone": "Viento",
-          "low": 2,
-          "high": 5
+          "low": 1,
+          "high": 4
         },
         {
           "zone": "Mosier",
           "low": 1,
-          "high": 6
+          "high": 4
         },
         {
           "zone": "The Dalles",
-          "low": 0,
+          "low": 1,
           "high": 4
         },
         {
           "zone": "Lyle",
           "low": 1,
-          "high": 5
+          "high": 4
         },
         {
           "zone": "Rufus",
           "low": 3,
-          "high": 10
+          "high": 6
         },
         {
           "zone": "Arlington",
-          "low": 6,
-          "high": 10
+          "low": 5,
+          "high": 9
         }
       ]
     },
     {
       "low": 1,
       "high": 10,
-      "avgKn": 4.7,
+      "avgKn": 3.7,
       "zones": [
         {
           "zone": "Swell City",
-          "low": 1,
-          "high": 6
-        },
-        {
-          "zone": "Stevenson",
-          "low": 2,
-          "high": 7
-        },
-        {
-          "zone": "Viento",
-          "low": 1,
-          "high": 7
-        },
-        {
-          "zone": "Mosier",
-          "low": 2,
-          "high": 6
-        },
-        {
-          "zone": "The Dalles",
           "low": 2,
           "high": 3
         },
         {
+          "zone": "Stevenson",
+          "low": 3,
+          "high": 5
+        },
+        {
+          "zone": "Viento",
+          "low": 3,
+          "high": 5
+        },
+        {
+          "zone": "Mosier",
+          "low": 1,
+          "high": 3
+        },
+        {
+          "zone": "The Dalles",
+          "low": 1,
+          "high": 4
+        },
+        {
           "zone": "Lyle",
           "low": 2,
-          "high": 7
+          "high": 3
         },
         {
           "zone": "Rufus",
           "low": 4,
-          "high": 10
+          "high": 6
         },
         {
           "zone": "Arlington",
-          "low": 5,
+          "low": 4,
           "high": 10
+        }
+      ]
+    },
+    {
+      "low": 1,
+      "high": 30,
+      "avgKn": 9.9,
+      "zones": [
+        {
+          "zone": "Swell City",
+          "low": 1,
+          "high": 15
+        },
+        {
+          "zone": "Stevenson",
+          "low": 4,
+          "high": 12
+        },
+        {
+          "zone": "Viento",
+          "low": 3,
+          "high": 13
+        },
+        {
+          "zone": "Mosier",
+          "low": 1,
+          "high": 16
+        },
+        {
+          "zone": "The Dalles",
+          "low": 1,
+          "high": 12
+        },
+        {
+          "zone": "Lyle",
+          "low": 1,
+          "high": 13
+        },
+        {
+          "zone": "Rufus",
+          "low": 4,
+          "high": 29
+        },
+        {
+          "zone": "Arlington",
+          "low": 4,
+          "high": 30
         }
       ]
     }
